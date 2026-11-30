@@ -1,3 +1,114 @@
+/* Cabecera */
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: rgba(0, 0, 0, 0.6); 
+    margin-left: 0px;
+}
+
+.main-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.nav-logo img {
+    height: 38px;
+    width: auto;
+    display: block;
+}
+
+/* Enlaces del menú */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    display: block;
+    padding: 10px 16px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: #ff5722;
+    color: #fff;
+}
+
+/* Botón hamburguesa */
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Animación hamburguesa -> X */
+.main-nav.open .nav-toggle span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.main-nav.open .nav-toggle span:nth-child(2) {
+    opacity: 0;
+}
+.main-nav.open .nav-toggle span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Compensar la cabecera fija */
+.content {
+    padding-top: 64px;
+}
+
+/* Que los anclajes no queden tapados por la cabecera */
+section[id] {
+    scroll-margin-top: 80px;
+}
+
 /* Video de fondo */
 .background-video {
     position: fixed;
@@ -150,8 +261,9 @@ header p {
 
 .lyrics {
     padding: 50px 20px;
+    background-color: rgba(0, 0, 0, 0.6); /* Fondo negro para ver bien la letra (se camuflaba con el fondo) */
     text-align: center;
-    background-color: rgba(0, 0, 0, 0.6); /* Fondo oscuro para contraste */
+    
     margin: 20px 0;
     border-radius: 10px;
 }
@@ -363,4 +475,312 @@ footer {
 footer p {
     margin: 0;
     font-size: 0.9rem;
+}
+
+
+
+/* SECCIÓN MÚSICA INTERACTIVA */
+.musica-section {
+    padding: 50px 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin: 20px 0px;
+    border-radius: 0px;
+    width:100%;
+    left:0;
+}
+
+.musica-vista { display: none; }
+.musica-vista.activa { display: block; }
+
+.musica-section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #fff;
+    text-align: center;
+}
+
+.musica-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+/* Grid discos */
+.discos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.disco-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s;
+    text-align: left;
+    padding: 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-family: inherit;
+}
+
+.disco-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff5722;
+    box-shadow: 0 0 25px rgba(255, 87, 34, 0.35);
+}
+
+.disco-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.disco-card-info { padding: 15px; }
+
+.disco-card-titulo {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0 0 5px;
+    color: #fff;
+}
+
+.disco-card-meta {
+    font-size: 0.85rem;
+    color: #ff8a65;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Botón volver */
+.btn-volver {
+    display: inline-block;
+    margin-bottom: 25px;
+    padding: 10px 18px;
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.2s, border-color 0.2s;
+    font-family: inherit;
+}
+
+.btn-volver:hover {
+    background-color: #ff5722;
+    border-color: #ff5722;
+}
+
+/* Layout disco y canción */
+.disco-layout,
+.cancion-layout {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 30px;
+    text-align: left;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.disco-cabecera { margin-bottom: 20px; }
+
+.disco-cabecera h2 {
+    text-align: left;
+    margin-bottom: 5px;
+    color: #ff5722;
+}
+
+.disco-meta {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #ff5722;
+    margin: 0;
+}
+
+.disco-imagen-detalle {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.disco-canciones-titulo,
+.cancion-bloque h3 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin: 0 0 12px;
+}
+
+/* Botones lista de canciones */
+.disco-canciones {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: track;
+}
+
+.disco-canciones li {
+    counter-increment: track;
+    margin-bottom: 8px;
+}
+
+.disco-canciones li button {
+    width: 100%;
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    padding: 12px 15px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.disco-canciones li button::before {
+    content: counter(track);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: rgba(230, 99, 12, 0.849);
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.disco-canciones li button:hover {
+    background-color: rgba(255, 87, 34, 0.15);
+    border-color: #ff5722;
+}
+
+/* Sidebar con plataformas */
+.disco-sidebar,
+.cancion-sidebar {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 20px;
+    height: fit-content;
+    position: sticky;
+    top: 90px;
+}
+
+.disco-sidebar h3,
+.cancion-sidebar h3 {
+    font-size: 1.1rem;
+    color: #fff;
+    margin: 0 0 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.plataformas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.plataforma-enlace {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.plataforma-enlace:hover {
+    background-color: rgba(255, 87, 34, 0.15);
+    border-color: #ff5722;
+}
+
+.plataforma-enlace img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Detalle de canción */
+.cancion-disco-meta {
+    font-size: 0.95rem;
+    color: #ff8a65;
+    margin: 0 0 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cancion-disco-meta a {
+    color: #ff8a65;
+    text-decoration: underline;
+}
+
+.cancion-bloque { margin-bottom: 30px; }
+
+.cancion-letra {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+#cancion-explicacion {
+    line-height: 1.7;
+    color: #ffffff;
+    font-style: italic;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .disco-layout,
+    .cancion-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .disco-sidebar,
+    .cancion-sidebar {
+        position: static;
+    }
+
+    .discos-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 15px;
+    }
+
+    .musica-section { padding: 30px 15px; }
+    .musica-section h2 { font-size: 1.5rem; }
 }
