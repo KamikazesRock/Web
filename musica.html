@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamikazes Rock</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+      <!-- Cabecera -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/kmkzs_banner-sin_fondo.png" alt="Kamikazes Rock">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="musica.html">Música</a></li>
+                <!-- <li><a href="#conciertos">Conciertos</a></li> -->
+                <li><a href="merchandising.html">Merchandising</a></li>
+                <!-- <li><a href="#quienes-somos">Quiénes somos</a></li> -->
+            </ul>
+        </div>
+    </nav>
+
+<section id="musica" class="musica-section">
+
+    <!-- 1. Listado Discos y singles -->
+    <div id="vista-catalogo" class="musica-vista activa">
+        <h2>Nuestra música</h2>
+        <div id="discos-grid" class="discos-grid">
+            <!-- generado por JS -->
+        </div>
+    </div>
+
+    <!-- 2. Disco/single -->
+    <div id="vista-disco" class="musica-vista">
+        <button type="button" class="btn-volver" data-accion="volver-catalogo">
+            ← Volver a la discografía
+        </button>
+
+        <div class="disco-layout">
+            <div class="disco-main">
+                <div class="disco-cabecera">
+                    <h2 id="disco-titulo"></h2>
+                    <p id="disco-meta" class="disco-meta"></p>
+                </div>
+                <img id="disco-imagen" alt="" class="disco-imagen-detalle">
+                <h3 class="disco-canciones-titulo">Lista de canciones</h3>
+                <ol id="disco-canciones" class="disco-canciones"></ol>
+            </div>
+
+            <aside class="disco-sidebar">
+                <h3>Plataformas:</h3>
+                <div id="disco-plataformas" class="plataformas-lista"></div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- 3. Canción -->
+    <div id="vista-cancion" class="musica-vista">
+        <button type="button" class="btn-volver" data-accion="volver-disco">
+            ← Volver al disco
+        </button>
+
+        <div class="cancion-layout">
+            <div class="cancion-main">
+                <h2 id="cancion-titulo"></h2>
+                <p id="cancion-disco-meta" class="cancion-disco-meta"></p>
+
+                <div class="cancion-bloque">
+                    <h3>Letra</h3>
+                    <pre id="cancion-letra" class="cancion-letra"></pre>
+                </div>
+
+                <div class="cancion-bloque">
+                    <h3>Explicación</h3>
+                    <p id="cancion-explicacion"></p>
+                </div>
+            </div>
+
+            <aside class="cancion-sidebar">
+                <h3>Plataformas</h3>
+                <div id="cancion-plataformas" class="plataformas-lista"></div>
+            </aside>
+        </div>
+    </div>
+
+</section>
+<section class="social-links">
+            <a href="https://www.instagram.com/kamikazesrockk/" target="_blank" class="social-link">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+            </a>
+            <a href="https://www.youtube.com/@kamikazesrock9935" target="_blank" class="social-link">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174883.png" alt="YouTube">
+            </a>
+            <a href="https://open.spotify.com/intl-es/artist/4L1JXwJqKqH8ArUgLjoXth?si=H05YPV3FQoS5v5rU9JQJhA" target="_blank" class="social-link">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174872.png" alt="Spotify">
+            </a>
+            <a href="https://music.youtube.com/channel/UCxmQw-SEIcv6b9JMV1ljA9A?si=UCB9lUyQfe3EI5rx" target="_blank" class="social-link">
+                <img src="images/icono_youtube_music.svg"> <!--alt="YouTube Music"-->
+            </a>
+        </section>
+    
+        <footer>
+            <p>&copy; 2026 Kamikazes Rock. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
