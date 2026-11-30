@@ -1,9 +1,421 @@
 [
   {
     "titulo": "Victoria",
-    "disco": "",
-    "enlace": "enlace cuando esté en youtube",
+    "disco_id": "victoria",
+    "tipo_disco": "single",
+    "enlace": 
+    {
+      "youtube_music": "https://music.youtube.com/playlist?list=OLAK5uy_lqGFr5HA85MbgYHQNWA28Vl525gLiSoW8"
+    },
+    "plataformas": {
+      "youtube_videoclip":"https://youtu.be/Xl698TtzEAA?si=1jWteqY-Vk78RvTu",  
+      "youtube_music": "https://music.youtube.com/playlist?list=OLAK5uy_lqGFr5HA85MbgYHQNWA28Vl525gLiSoW8",
+      "amazon": "https://www.amazon.com/gp/product/B0HM921CHM",
+      "apple": "https://music.apple.com/us/album/victoria-single/6820533762",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/victoria",
+      "boomplay": "https://www.boomplay.com/songs/EQuHeq3J0WhpPoMg4MyYnWkc?from=search",
+      "deezer": "https://www.deezer.com/es/album/1116162482",
+      "distrokid": "https://distrokid.com/hyperfollow/kamikazesrock/victoria",
+      "spotify": ""
+    },
     "letra": "Por qué la historia \nEs ignorada sin razón \nPor qué olvidamos \nNuestro pasado, nuestro error\n\nMortal, la maldición \nDe repetir cada error \nDar vía libre al opresor\nEmpieza la invasión!\n\nVictoria, victoria, contra la invasión \nVictoria victoria, contra la opresión \nVictoria, victoria, no al invasor \nVictoria victoria, firmes contra su opresión\n\nLas bombas caen\nPero no callan nuestra voz\nArden las calles\nDesean nuestra destrucción \n\nMatanzas que ocultarán\nPiensa mal y acertarás\nHan defendido al opresor \nFrenemos la invasión!\n\nVictoria, victoria, contra la invasión \nVictoria, victoria, contra la opresión \nVictoria, victoria, no al invasor\nVictoria victoria, siempre firmes contra su opresión\n\nLa historia se repite una y otra vez \nLlegará el día en el que salgan del poder \nLos que aumentan la miseria caerán\nCon nuestra unión les vamos a ganar\n\nVictoria, victoria, contra la invasión \nVictoria, victoria, contra la opresión\nVictoria!\n\nVictoria, victoria, contra la invasión \nVictoria, victoria, contra la opresión\nVictoria, victoria, no al invasor\nVictoria victoria, siempre firmes contra su opresión",
     "explicacion": "Por los pueblos en guerra. Por los pueblos invadidos. Por los pueblos oprimidos."
+  },
+  {
+    "titulo": "Entre dos lugares",
+    "disco_id": "entre dos lugares",
+    "tipo_disco": "single",
+    "plataformas": {
+      "youtube_videoclip":"https://youtu.be/6_SV8wgI1sY?si=xdRB7I0eLjBd8-Wv",  
+      "youtube_music": "",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "",
+      "boomplay": "",
+      "deezer": "",
+      "distrokid": "",
+      "spotify": ""
+    },
+    "letra": "Entre dos lugares\nApartado y olvidado\nReposa la cura de tus males\nCuando has sido traicionado\n\nCambia tu punto de vista\nTe descubre que la soledad\nEs mejor que en ti exista\nPara eliminar la absoluta maldad\n\nVives una vida impuesta\nPor los que te impiden soñar\nTú mismo hallarás la respuesta\nY por fin podrás despegar\n\nVives una vida impuesta\nPor los que te impiden soñar\nTú mismo hallarás la respuesta\nY por fin podrás despegar\n\nDespegar!\n\nEntre dos lugares\nApartado y olvidado\nReposa la cura de tus males\nCuando has sido traicionado",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Estoy en guerra",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"https://www.youtube.com/watch?v=BHzFWvfUXuY&list=RDBHzFWvfUXuY&start_radio=1",  
+      "youtube_music": "https://music.youtube.com/watch?v=wQhpr8Dlv-w&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/estoy-en-guerra-2",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yFMBMHUUVbGTYmDxnE",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/36Gii9n5qpwrLQHxuQneU2?si=82b1566ed79548de"
+    },
+    "letra": "Estoy en guerra para después lograr la paz\nLucho batallas que yo mismo quise crear\nSoy asesino con premio nobel de la paz\nMe importan mucho los demás,\nLes puedo arrebatar todo gracias a mi bondad\nImpongo dictaduras asesinas, ¡y me apoyáis!\nPorque soy un demócrata y vosotros me votáis\n\nQuiero sentir el universo ante mí\nY decidir, quiénes van a morir\nY destruir\n¡Mi planeta!\n\nEstoy en guerra y nadie me va a parar\nLucho batallas para que mueran los demás\nSolo el dinero me da la felicidad\nMe importa una mierda los demás,\nLes puedo arrebatar todo gracias a mi maldad\nImpongo dictaduras asesinas y me da igual\nPorque al final de todo no soy yo quién va a palmar\n¡Nadie me va a parar!\n\nQuiero sentir el universo ante mí\nVoy a mentir, el que más de mi país\nY destruir\n¡Mi planeta!\n¡Nuestro planeta!\n¡Tu planeta!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Mi vida",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=kwMXFcDeN3M&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/mi-vida",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yDZqXQmdGcrg7elLdY",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/272ROGOvTk0bfJoJVA8Kde?si=ad74e047efb241eb"
+    },
+    "letra": "Una vez mi alma se perdió en el cielo\nQuiso huir para que nadie le pueda arrastrar\nHacia un agujero, donde no puedo escalar\n¡Que están todos mis males que me van a ahogar!\n\nVoy buscando la manera de seguir siendo quién soy\nVivir como si mi último día fuera hoy\nMientras que otros sufren y no olvidan sus heridas\nHaré lo que yo quiera, ¡porque es mi vida!\n\nNo me preguntes cuánto duele una traición\nO si dista mucho el odio y el amor\nNo soy más que un imbécil sin palabra\n¡Que va a luchar por su sueño hasta el final!\n\nVoy lento navegando en un océano de ideas\nQue se hunden cuando las intento rescatar\nMe arrastro en solitario hacia mi propia salida\nPor muy lejos que esté, la intentaré alcanzar...\n\nVoy lento navegando en un océano de ideas\nQue se hunden cuando las intento rescatar\nMe arrastro en solitario hacia mi propia salida\nPor muy lejos que esté, la intentaré alcanzar\nVoy buscando la manera de seguir siendo quién soy\nVivir como si mi último día fuera hoy\nMientras que otros sufren y no olvidan sus heridas\nHaré lo que yo quiera, ¡porque es mi vida!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Postureo",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=Ol8iME-4jos&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/postureo",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yGjRSuKFBlkkQGLKDl",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/58cH9YgUtAXKrQRFAjlsch?si=c45b2db413c946d0"
+    },
+    "letra": "Un día más para vaguear\nOtra foto más en Instagram\nDos horas más de memes mirar\nY veintidós más de posturear\nMil, dos mil, tres, qué más da\nMi mierda a nadie le importa\nMis fotos menos todavía\n¡Mis videos qué más les dan!\n\n¡Yo me quiero ir al bar!\n¡Yo me quiero ir al bar!\n¡Yo me quiero ir al bar!\n¡Yo me quiero ir al bar!\n\nNo trato de entretener\nSolo quiero pasta ganar\nEn barcos y coca gastar\nY sin talento, dinero crear\nMe aprovecho de la idiotez\nY ésta no es la primera vez\nVendo con banalidad\n¡Y esto no ha hecho más que empezar!\n\n¡Yo me quiero ir al bar!\n¡Yo me quiero ir al bar!\n¡Yo me quiero ir al bar!\n¡Yo me quiero ir al bar!\n\n¡Yo me quiero ir al bar!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "En ruinas",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=a1DCafNZEQc&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/en-ruinas",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yGJx2QcDk1Hq46QtCA",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/5YgPPDc6fVZS3v3n3jGQdi?si=a60dca0ea9e24fc7"
+    },
+    "letra": "Desperté y a mi alrededor todo sigue en ruinas\nYa no sé qué es un hogar, borraron nuestra identidad\nEsperé por vuestro milagro para salvarnos\nNuestra vida sigue igual, nos mentisteis sin pensar\n\n¿Qué demonios pasará en esta tierra bañada en mal?\nOs centrasteis en robar riqueza y felicidad\n\nLucharemos por lograr la libertad\nNo tener miedo a vivir, poder alcanzar la paz\nBrindaremos por los que no pueden estar\nPor un futuro sin terror, sin tiranos en el altar\n\nQuise huir a otro país, no nos querían\nNos escupen por las calles, desean nuestra expulsión\nSueño con volver a ver, la bandera de la paz\nOndeando por el mundo, exigiendo igualdad\n\n¿Qué demonios pasará con nuestra felicidad?\nOs centrasteis en robar, pero un día llegará\n\nEl momento de volver a empezar\nNo tener que escuchar explosiones sin parar\nLucharemos para por fin poder gritar\nSin el miedo a morir, la palabra libertad\n\nLucharemos, por lograr la libertad\nNo tener que escuchar explosiones sin parar\nBrindaremos, y por fin podré gritar\nSin el miedo a morir, ¡la palabra libertad!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Atrocidad",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=fKVOaPFA1_w&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/atrocidad",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yHen1cOsacfZGLcI9U",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/3geW7VgvuTvGmnylKGB3lp?si=db7eef15f02e4871"
+    },
+    "letra": "Un hombre condenado por su propia obsesión\nConseguir lo que quiere, dando igual el precio a pagar\nY sin importarle, destruye cualquier corazón\nDestruye toda una vida y solo acaba de comenzar\n\nY al terminar, asesina a una de ellas, haciéndolo sin piedad\nNuestras vidas no pueden ser destruidas \nPor un cobarde que solo tiene maldad\n\nY lo repite una y otra vez\nPero en él caerá la tormenta\nNadie creerá en él y nadie le va a querer\nY con él enjaulado habrá un nuevo amanecer\n\nDespués de sembrar a inocentes el miedo\nDe la pena intentará librarse\nLa atrocidad no le importa y la querrá hacer de nuevo\nNo habrá sitio para otra humillación\nYa no habrá sitio para otra violación\nY los que prefieren matar antes que disculparse\n\nY lo repite una y otra vez\nPero en él caerá la tormenta\nNadie creerá en él y nadie le va a querer\nY con él enjaulado habrá un nuevo amanecer\n\n(Habrá un nuevo amanecer)\n¡Habrá un nuevo amanecer!\nNuevo amanecer.",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Cuánto vale una vida",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=hm7cOOkprL4&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/cu-nto-vale-una-vida",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yHOUgfzXZwRh53ylDg",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/7GldSnE0ZYj3kFIc9GBp5R?si=f1671491999e473e"
+    },
+    "letra": "Cuánto vale una vida, cuánto valen un millón\nQue mueren por injusticias, petróleo y la religión\nUnos luchan sin cesar para ver otra vez el sol\nHuyendo de todo el mal que el ser humano creó\n\n¿Es la solución las armas para tu seguridad,\nSi niños mueren de una bala en la escuela de tu ciudad?\nMueren en bombardeos miles de inocentes\n¡Son imágenes que nunca se irán de mi mente!\n\n¿Cómo quiere el humano evolucionar,\nSi siguen habiendo esclavos en la actualidad?\n¡Inmigrantes odiados, culpándoles nuestros errores\nEn vez de señalar a los que nos roban millones!\n\n¿Es la solución las armas para tu seguridad,\nSi niños mueren de una bala en la escuela de tu ciudad?\nMueren en bombardeos miles de inocentes\n¡Son imágenes que nunca se irán de mi mente!\n\nCuánto vale una vida, cuánto valen un millón\nQue mueren por injusticias, petróleo y la religión\nUnos luchan sin cesar para ver otra vez el sol\nHuyendo de todo el mal que el ser humano creó",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Caminando por mi reino",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=gJ4-qN9odsk&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/caminando-por-mi-reino",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yI8hHLGFeoyBv0yNSB",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/3sC3GwHx0u9tiTjc1r9Hsp?si=95ca789f02b541d3"
+    },
+    "letra": "",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Cristales rotos",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=ccPDU2qiNpk&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/cristales-rotos",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yIOloFRZOrdelOHJys",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/3MQ2g1PCqXVlb1A2lTz5Od?si=0e4d43e67b5a479c"
+    },
+    "letra": "Cristales rotos giran a mi alrededor\nY en mi cabeza se van a clavar\nMe pregunto si voy a sentir dolor\nSolo pensando en ello o solo al respirar...\n\nEl mundo funciona como una máquina\nQue lentamente, se va agotando\nLentamente, se me cae una lágrima\nY lentamente, el tiempo va pasando\n\nParece que no hay tiempo pa' poder pensar\nTodo seguirá así y no se va a cambiar\nParece que no hay tiempo pa' poder pensar\nTodo seguirá así y no se va a cambiar\n\nHay gente que se rinde y siempre le dicen a dónde ir\nY que sus sueños no los pueden perseguir\nLe imponen todo sin que puedan decidir\nY me pregunto si volverá a reír...\n\nSeguimos siendo esclavos sin ningún valor\nNada podrá curar nuestra desolación\nParece que no hay tiempo pa' poder pensar\nTodo seguirá así y no se va a cambiar\n\nCristales rotos giran a mi alrededor\nY en mi cabeza se van a clavar\nMe pregunto si voy a sentir dolor\nSolo pensando en ello o solo al respirar...",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Algo bien",
+    "disco_id": "guerra!",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=gUyi2t4Cpkk&list=OLAK5uy_m3C208y3JnUiHiMSheYxGOxb4xwAmCznA",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/algo-bien",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356yJaQCVUXFYFOOhSmDT",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/7sMLkh0jKZIhb8VKNIWAPS?si=c51383d6f1f14195"
+    },
+    "letra": "Dos semanas intentando\nSeguir una recta hasta el final\nMi interior sigue sangrando\nPor una herida que nunca se va a cerrar!\n\nMil días pensando en cómo escapar\nDe esta lotería que no ganaré jamás\nSolo sé que en ella nunca quise participar\nY que mi vida se contamina más y más\n\nY si hago algo bien\nLo que hago mal siempre es lo que cuenta\nVeo un camino lleno de oscuridad (de oscuridad)\nY que mi desesperación aumenta!\n\nY si hago algo bien\nLo que hago mal siempre es lo que cuenta\nVeo un camino lleno de oscuridad (de oscuridad)\nY que mi desesperación aumenta!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Mi barco, mi tesoro",
+    "disco_id": "mi barco, mi tesoro",
+    "tipo_disco": "single",
+    "plataformas": {
+      "youtube_videoclip":"https://www.youtube.com/watch?v=s3fC2eJg9r4",  
+      "youtube_music": "https://music.youtube.com/watch?v=x4amkT_rpgI&si=Pt4fU03m6aw32HTy&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/mi-barco-mi-tesoro",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356GZieK9LctsHy08rsR3",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/album/2ww7yi637MQDKUD5Vq1sBG?si=ulXk819CRJCUBBxo3ZdIKg"
+    },
+    "letra": "Saltando barco en barco nos esperan en el mar\nBatallas casi a diario y riquezas por saquear\nEl miedo al vernos hacen que nos supliquen piedad\nAquellos que una vez traicionaron a muchos de nosotros\n\nDoy un paso al frente al mundo nuevo sin temor\nYa no hay marcha atrás no tengo que temer\nSintiendo el viento viajo con mi botella de ron\nbebiendo hasta que el sol se ponga y mañana más!\n\n\"Y del trueno al son violento\nY del viento a rebramar\nYo me duermo sosegado\nArrullado por la mar\"\n\nLa fiesta comenzó, y la tripulación\nGastando todo el oro en la taberna esta noche\nYa no nos queda ni alcohol, tendremos que volver\nA atacar, otro buque con licor!\n\n\"Que es mi barco mi tesoro\nQue es mi dios la libertad\nLa ley, la fuerza y el viento\nMi única patria es la mar\"",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Intro (Después del caos)",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=3AFCWsyrAak&si=EUBxhFYplC4JJp_X&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/intro-despu-s-del-caos",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356ySomg4EIOYSo8FGroV",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/5H8xcPtxPLtRmaG56sZUsR?si=11b3edea25904ea2"
+    },
+    "letra": "(Canción instrumental)",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Hasta el final",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=oqSV3AQR_IA&si=jL4q0Ukf_J9AFQBW&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/hasta-el-final",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356Acdyxx2hCJHvvZttEV",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/5Pvx0Gopnsx7zvZWBs2oOx?si=bf3908a964b74026"
+    },
+    "letra": "Lejos de rendirnos y cerca de remontar\nYa vividos con locura años locos de ansiedad\nMientras nos ponían trabas hasta para respirar\nY después de tantas hostias volveremos a luchar\n\nY encontrar, la manera de aguantar\nInsistir y avanzar\nSin caer al abismo\nYa no pueden ocultarnos, que nos quieren enfrentar\nPero somos muchos más y listos para continuar\n\nLucharemos de pie por la libertad\nSeguiremos en pie hasta el final\nVolveremos a ver nuestra libertad\nSeguiremos en pie, hasta el final\n\nNos han atacado y nos vamos a defender\nIntentaron humillarnos pero no podrán ganar\nTanto ruido que hemos hecho y ruido que vamos a hacer\nJuntos somos muchos más, listos para arrasar!\n\nY disfrutar, cada oportunidad\nDe cantar hasta hartar\nSin miedo a ser tú mismo\nYa no pueden ocultarnos, que nos quieren enfrentar\nPero somos muchos más y listos para continuar\n\nLucharemos de pie por la libertad\nSeguiremos cantando hasta el final\nVolveremos a ver nuestra libertad\nSeguiremos en pie, hasta el final!\nHasta el final\n\nPor la libertad\nHasta el final",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Fly away",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=95MZ_Eql9vE&si=A3yS9SAQJJIYlY6Z&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/fly-away",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356AcXLY0k0z0zfK7hjp5",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/55P0GWQImuhFVMSzqXWhP2?si=1e8a848407184aa8"
+    },
+    "letra": "Sientes estar perdido en cualquier lugar\nAtrapado y sufriendo en una espiral\nDe traiciones e injusticias\nAcorralado de toxicidad\n\nHarto de sentirte inútil y eso va a cambiar\nNo ser libre para protestar\nDejarlo todo y volar\nDejar atrás la crueldad,\n\nVivida tantos años\nHarto de estar callado\nY con ganas de explotar,\nContra el mundo! \nSpread your wings and fly away\nSpread your wings and fly away\nStand up and fight together\nStand up and fight forever!\n\nSpread your wings and fly away\nSpread your wings and fly away\nStand up and fight together\nStand up and fight forevermore!\n\nHarto de sentir odio alrededor\nY llenarte de alcohol para olvidar\nCuando aquellos que más quieres,\nNo paran de pelear\n\nHas guardado el dolor en tu interior\nY estás, a punto de explotar\nDejarlo todo y volar\nDejar atrás la crueldad\n\nVivida tantos años\nHarto de estar callado\nY con ganas de gritar,\nContra el mundo!\n\nSpread your wings and fly away\nSpread your wings and fly away\nStand up and fight together\nStand up and fight forever!\n\nSpread your wings and fly away\nSpread your wings and fly away\nStand up and fight together\nStand up and fight forevermore!\n\nStand up and fight until we die!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Ni patria ni fronteras",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=0eo7sW0qk2o&si=ExaUQ_Dd-kXMnEoH&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/ni-patria-ni-fronteras",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356Ady1548zlbhrBrpeUg",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/1zI1nj6LdcXvJQMBfBK4vr?si=a9ea1a09b09f40b2"
+    },
+    "letra": "No habrá muros ni dolor\nNi patria ni fronteras\nQue nos puedan separar\n\nHemos sido testigos del pueblo sin alma, sin fuerza y sin voto\nDestrucción de hogares y seres llevados a su extinción\nVeo trozos de tela que matan y dicen que unen a todos\nGenocidios que fueron llamados campañas de pacificación\n\nY quiero, vivirlo:\n\nNo habrá muros ni dolor\nNi patria ni fronteras\nQue nos puedan separar\n\nNo habrá arma ni oración\nNi Dios ni banderas\nQue nos vayan a salvar\n\nHemos sido testigos de sectas que borran la vida a humanos\nDictadores que hicieron ríos de sangre en su nación\nMe dijeron que eres más bueno si pasas el día rezando\nMientras van deseando la muerte a gente por dónde nació\n\nY quiero, vivirlo:\n\nNo habrá muros ni dolor\nNi patria ni fronteras\nQue nos puedan separar\n\nNo habrá arma ni oración\nNi Dios ni banderas\nQue nos vayan a salvar\n\nNo habrá tanque ni misil\nNi ninguna guerra\nQue nos vaya a hacer frenar\n\nNo habrá odio ni dolor\nNi habrá fronteras\nQue nos puedan separar\nQue nos vayan a frenar",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Cansado de derrotas",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"https://youtu.be/rTLWZ7x5SKM?si=WzMgYRxxl6BP2WsL",  
+      "youtube_music": "https://music.youtube.com/watch?v=qde9Ugw-SZs&si=Q5vR9btOQAk1bRYY&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/cansado-de-derrotas",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356Ae9RUGlWLntORB9a4e",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/4E9l0ZVw2RhfKeBjMlolwM?si=3b58216b5cfb45bd"
+    },
+    "letra": "Voy huyendo constantemente\nDe su hipocresía y falsedad\nEvitar su manipulación\nFui buscando alguna opción \nPara no tenerlos en frente \nY pensar si me voy a salvar\nPensar, en cómo actuar \nEn medio de este mar\n\nPeleando por nunca naufragar \nRodeado de tormentas que me empujan a ahogarme en su maldad\nEsperando a llenarme de valor\nResistir en este infierno que han creado y luchar hasta escapar\n\nCansado de derrotas\nCansado de estallar\nContra la vida y los de arriba, sin poder reaccionar\n\nSiempre la misma historia \nSiempre ser uno más\nQue pierde el tiempo esperando un cambio que nunca vendrá\n\nCansado de derrotas\nCansado de estallar\nContra varias injusticias, sin poder reaccionar,\nEsperando un cambio, en vez de actuar!\n\nPor qué hay tantos dispuestos\nA mantener un sistema \"desfasau\"\nSabiendo que no funciona\n\"Que está prohibido arreglar\"\n\nHan impuesto el miedo en tu mente\nQue es mejor dejarlo como está \nY tú nunca ganarás\nEn medio de este mar\n\nPeleando por nunca naufragar \nRodeado de tormentas que me empujan a ahogarme en su maldad\nEsperando a llenarme de valor\nResistir en este infierno que han creado y luchar hasta escapar\n\nCansado de derrotas\nCansado de estallar\nContra la vida y los de arriba, sin poder reaccionar\n\nSiempre la misma historia \nSiempre ser uno más\nQue pierde el tiempo esperando un cambio que nunca vendrá\n\nCansado de derrotas\nCansado de estallar\nContra varias injusticias, sin poder reaccionar,\nEsperando un cambio, en vez de actuar!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "No nos podrán callar",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=n7dQ6wzQmRA&si=Eo0kr6Yf_pFkTnoQ&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/no-nos-podr-n-callar",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356AeypbS36rqp7U4OTX8",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/2BqwMeHH3f8sjrGM9fLcue?si=3f3ce78d42c74be2"
+    },
+    "letra": "Me encierro dentro de mi mente intentando comprender\nSi actúo en consecuencia con lo que puedo perder\nSi el espejo me refleja lo que pasa o está por ver\nEn la desalmada hoguera donde quieren verme arder\n\nNo nos podrán callar\nAhora toca reaccionar\nBasta ya de aguantar\nSu gran inutilidad\n\nSentimos miedo al vernos indefensos y sin reacción\nAnte sus imposiciones, buscan nuestra sumisión\nEmpeñados en dejarnos aislados y sin voz\nPero nuestra fuerza emerge con ganas de acción\n\nNo me podrán callar\nSe activó la cuenta atrás\nEl cambio vendrá\nBasta ya de aguantar\n\nPoco a poco se acerca nuestra oportunidad\nHay que quitarnos la venda, aún hay tiempo pa actuar\nEl reloj se ralentiza y nos quiere indicar\nSi no arriesgas no vas a ganar\n\nNo nos podrán callar\nAhora toca reaccionar\nSolo quiero continuar\nVivo!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "En cielos e infiernos",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=oZKtdBDoi3I&si=Yhj33am202PMAEbk&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/en-cielos-e-infiernos",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356Af00WoggbmNRPNC6Fo",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/0S7A4bnrYBrla2pQ8itNuP?si=a8764887a24e435e"
+    },
+    "letra": "Una historia sin engaños\nMuchos sueños por soñar\nCorazones sienten algo\nQue nadie puede imaginar\nVeranos que son inviernos\nSin rastro de aquel sol\nQue ilumina eternamente\nQue me dice quién soy yo\n\nQue me dice quién soy yo\n\n\nRecuerdos que hacen sangre\nRecuerdos que hacen llorar\nTe echaré de menos\nUna vez más\nMiradas envenenadas\nQue me dicen ¡Cambia ya!\nDespedidas duelen tanto\nNo puedo parar de pensar...\n\nNo puedo parar de pensar!\n\nYo voy,\nCaminando en cielos e infiernos\nRenunciaré a no ser libre en todo momento\nPoder volar y sentir con nuestras propias manos\nNuestro sueño y viviremos juntos como hermanos\nHasta la eternidad!\n\nNuestro fuego se mantiene\nAunque tengamos mil batallas\nMe quedará esta cicatriz\nQue no sé cómo curar!\nIntento atravesar\nEse muro que nos separa\nY vencer al dolor\nQue al irte me dio...\nQue al irte me dio!\n\nCaminando en cielos e infiernos\nRenunciaré a no ser libre en todo momento\nPoder volar y sentir con nuestras propias manos\nNuestro sueño y viviremos juntos como hermanos\nHasta la eternidad!",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Volveremos a empezar",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=4mXY8koeFjA&si=Wy-7VGnE-ppOU3-N&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/volveremos-a-empezar",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356AfipguO9GBPiff3qs5",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/346KEmK3qsnBudpZl5kzVO?si=8ceca6c0a320475e"
+    },
+    "letra": "De la calma a la tormenta sin poder dar marcha atrás\nPreguntando todo el rato qué es mentira y qué es verdad\nAferrado a las promesas de que ibas a volver\nMe mentiste tantas veces, y te volví a creer\n\nDía y noche obsesionado por pensar en no fallar\nY por mucho que me frenen solo pienso en avanzar\nHe ardido y me he helado pero sigo aquí en pie\nAguantando cada golpe, hasta poder vencer\n\nHe buscado por desiertos esperando encontrar\nEl causante y solución a mi sequía infernal\nEsquivando cada trampa que pusieron en mi hogar\nDestruyendo cada prueba nueva de debilidad\n\nVolveremos a empezar, una vez más\nOlvidar a quién nos quiso separar\nVolveremos a empezar y seguiré\nPeleando una vez más hasta vencer\n\nVolveremos a empezar, una vez más\nOlvidar a quien nos quiso traicionar\nVolveremos a empezar y seguiré\nPeleando una vez más hasta vencer",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Nos han dividido",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=_l-kid2xaKs&si=vpynrcuKE8CExrii&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/nos-han-dividido",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356AfI8ksCoYzbCHuQCVf",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/0Tw30Ik2fN1xYUFvJ7olUP?si=3b4015a60eba4e88"
+    },
+    "letra": "No entiendo cómo se pueden aceptar\nSus mentiras y su corrupción\nComo tontos les seguimos premiando\nTienen vía libre para robar\n\nEsos aires de superioridad\nSu cambio al llegar al poder\nSe llenan la boca con varias promesas\nQue nunca cumplirán\n\nA menudo veo su manipulación\nEn las redes y en la televisión\nSu único objetivo es beneficiarse\nDe nuestro voto y ansiedad\n\nHay familias que se van al paro\nNo pueden casi ni llegar a fin de mes\nY por qué hay otros que cobran tanto\nSi no presentan una maldita solución\n\nSeguimos enfrentados, encerrados\n\nNos han dividido\nNos han quitado la fuerza\nEs una democracia donde gana el que mejor sabe engañar\nLo han normalizado\nLo hemos normalizado\nNo hay meritocracia dame tu voto y te daré mediocridad\n\nYa he perdido la cuenta\nDe los títulos y másters regalados\nDe los millones de euros desviados\nY la justicia no les va a sancionar\n\nTraicionado por los nuestros\nLos que nos iban a salvar\nTanto odio generado\nY tantas ganas de cambiar\n\nEste mundo y su maldad\nLos corruptos pagarán\nEl dolor que nos causaron\nSus mentiras caerán\n\nNos han dividido\nNos han quitado la fuerza\nEs una democracia donde gana el que\nmejor sabe engañar\nLo han normalizado\nLo hemos normalizado\nNo hay meritocracia dame tu voto y te\ndaré mediocridad\n\nDame tu voto y te daré mediocridad\n\nDame tu voto y te daré mediocridad",
+    "explicacion": ""
+  },
+  {
+    "titulo": "En la memoria",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=Zc-6LW_cQAs&si=VCeWayZn4nceU9z9&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/en-la-memoria",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356AglEuxQqcAbAZYGnlO",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/0KEkklUCNALoEUdycs9NuO?si=a298ad71b00a4b4b"
+    },
+    "letra": "Restos de heridas, almas sin paz\nRecuerdan sus días, en este lugar\nRestos de muerte, que no se irán\nReposan dormidos, duermen hasta la eternid-\n\nAlmas hundidas, en un lodazal\nEn tierra de nadie, nació su final\nRestos de muerte, versos de paz\nReposan perdidos, nunca jamás regresarán\n\nSiento, que el miedo me rodea\nDe la vida a la miseria\nTan rápido que nunca lo pude asimilar\nInfierno sobre tierra\nSembrado de violencia\nLas peores pesadillas se hicieron realidad\n\nEn tumbas, barro y sangre, las balas me\nvan a aplastar\nNi los muertos pueden descansar en paz\nViviendo atrapados, el tiempo se hace\neterno\nPensando cuántas horas más podremos\naguantar...\n\nGuardo siempre en la memoria\nLa esperanza de acabar\nDe sufrir y regresar\nNacer de nuevo en mi hogar\n\nGuardo siempre en la memoria\nCada imagen de maldad\nQue jamás podré contar\nQue jamás podré olvidar\n\nHeridos, y resistiendo asaltos\nLlenos de cicatrices\nNos invade el enemigo y la depresión\nDurmiendo en trincheras\nMis piernas se congelan\nY lentamente nos morimos en cada rincón\n\nDesesperados por volver a nuestro hogar\nDesesperado por volver a mi hogar\n\nGuardo siempre en la memoria\nLa esperanza de acabar\nDe sufrir y regresar\nNacer de nuevo en mi hogar\n\nGuardo siempre en la memoria\nCada imagen de maldad\nQue nunca podré olvidar\nQue jamás podré borrar\n\nRestos de muerte, versos de paz\nReposan dormidos, duermen hasta la\neterni...(dad)",
+    "explicacion": ""
+  },
+  {
+    "titulo": "Sangre derramada",
+    "disco_id": "divididos",
+    "tipo_disco": "album",
+    "plataformas": {
+      "youtube_videoclip":"",  
+      "youtube_music": "https://music.youtube.com/watch?v=HnAQVbv1LuQ&si=01ywYAuCGLYdszS0&drli=1",
+      "amazon": "",
+      "apple": "",
+      "bandcamp": "https://kamikazesrock.bandcamp.com/track/sangre-derramada",
+      "boomplay": "",
+      "deezer": "https://link.deezer.com/s/356AgQugYaj2hTvQZhOAO",
+      "distrokid": "",
+      "spotify": "https://open.spotify.com/intl-es/track/5uLw4Gyl25mOWUcpi8k830?si=6ffc2e551297459a"
+    },
+    "letra": "Todos impacientes, el show va a comenzar\nLo que pasa en el ruedo no me gusta pero me da igual\nSé que soy hipócrita pero para qué cambiar\nPara qué mover un dedo, si me voy a cansar\n\nLentamente desvanece antes del golpe final\n\"Pero al menos tiene oportunidad para luchar\"\nProtegerse de una muerte anunciada\nUn sacrificio que entretiene a la gente culturizada\n\nUna cultura disfrazada de humillación\nDe maltrato, asesinato y de premio una ovación\nManifestantes? Un par de antisistemas\nO quizás alguno más porque esto está en decadencia!\n\nNo es tradición, si hay sangre derramada\nNo es tradición, si hay sangre derramada\nNo es tradición, es sangre derramada\nHay que dejar atrás la hipocresía y despertar!\n\nDeja de ser cómplice de la tortura animal\n\"Solo voy por el ambiente, lo demás me da igual\"\nPero con tu entrada mantendrás su chiringuito\nDe poco servirá si lanzas un par de silbidos\n\nNo es tradición, si hay sangre derramada\nNo es tradición, si hay sangre derramada\nNo es tradición, es sangre derramada\nHay que dejar atrás la hipocresía y despertar!",
+    "explicacion": ""
   }
 ]
+
