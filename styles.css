@@ -858,3 +858,19 @@ body {
     max-width: 100%;
     overflow: hidden;
 }
+
+
+/*  Arreglar el overflow horizontal por .name-image para el móvilc*/
+@media (max-width: 768px) {
+    /* Recortamos el desbordamiento visual del header.
+       Como el banner tiene fondo transparente alrededor,
+       se recortan zonas vacías, no el texto del logo. */
+    header {
+        overflow: hidden;
+    }
+
+    .name-image {
+        transform: scale(1.5);
+        transform-origin: center;
+    }
+}
