@@ -784,3 +784,77 @@ footer p {
     .musica-section { padding: 30px 15px; }
     .musica-section h2 { font-size: 1.5rem; }
 }
+
+/*Menú hamburguesa para móvil*/
+@media (max-width: 768px) {
+    .nav-toggle {
+        display: flex;
+    }
+
+    /* El contenedor de los links pasa a ser un desplegable */
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background-color: rgba(0, 0, 0, 0.96);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+    }
+
+    /* Abierto: se despliega */
+    .main-nav.open .nav-links {
+        max-height: 340px;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        padding: 15px 20px;
+        border-radius: 0;
+        text-align: center;
+        font-size: 1.05rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-links li:last-child a {
+        border-bottom: none;
+    }
+
+    .nav-logo img {
+        height: 30px;
+    }
+}
+
+/* FIX DESBORDAMIENTO HORIZONTAL EN MÓVIL */
+
+/* 1. Que el padding no sume al ancho declarado */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Reset completo del margen por defecto del navegador
+      (tu CSS solo reseteaba margin-left) */
+body {
+    margin: 0;
+    overflow-x: hidden; /* red de seguridad */
+}
+
+/* 3. La sección de música ya no necesita width:100% explícito
+      (un <section> ya ocupa el 100% de su padre) */
+.musica-section {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
